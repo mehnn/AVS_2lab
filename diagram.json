@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "author": "Student adaptation of Antrick56 electronic lock",
+  "editor": "wokwi",
+  "parts": [
+    {"type": "wokwi-arduino-uno", "id": "uno", "top": 130, "left": 30, "attrs": {}},
+    {"type": "wokwi-membrane-keypad", "id": "keypad", "top": 30, "left": 405, "attrs": {}},
+    {"type": "wokwi-servo", "id": "servo", "top": 360, "left": 350, "attrs": {"horn": "single"}},
+    {"type": "wokwi-buzzer", "id": "buzzer", "top": 340, "left": 570, "attrs": {"volume":"0.35"}},
+    {"type": "wokwi-pushbutton", "id": "button", "top": 320, "left": 260, "attrs": {"color":"blue", "label":"Manual"}}
+  ],
+  "connections": [
+    ["keypad:R1", "uno:9", "purple", []],
+    ["keypad:R2", "uno:8", "purple", []],
+    ["keypad:R3", "uno:7", "purple", []],
+    ["keypad:R4", "uno:6", "purple", []],
+    ["keypad:C1", "uno:5", "green", []],
+    ["keypad:C2", "uno:4", "green", []],
+    ["keypad:C3", "uno:3", "green", []],
+    ["keypad:C4", "uno:2", "green", []],
+    ["servo:PWM", "uno:12", "orange", []],
+    ["servo:V+", "uno:5V", "red", []],
+    ["servo:GND", "uno:GND.1", "black", []],
+    ["buzzer:2", "uno:13", "orange", []],
+    ["buzzer:1", "uno:GND.2", "black", []],
+    ["button:1.l", "uno:10", "blue", []],
+    ["button:2.l", "uno:GND.3", "black", []]
+  ],
+  "dependencies": {}
+}
